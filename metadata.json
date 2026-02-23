@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Agent OS",
+  "description": "OpenClaw is a next-generation AI Workforce Management System built on the secure NanoClaw 'Body + Brain' architecture. It enables organizations to deploy, delegate, and monitor AI employees across specialized tiers. Features include real-time operational status, secure Google Workspace integration (Gmail, Calendar, Drive), and an interactive Agent Lab for exploring universal agentic patterns and portable MCP skills. Designed for high-autonomy tasks with enterprise-grade container isolation.",
+  "requestFramePermissions": []
+}
